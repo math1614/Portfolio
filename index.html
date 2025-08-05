@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">    
+</head>
+<body>
+    <!-- Cabeçalho -->
+<header>
+    <h1>Matheus Augusto</h1>
+    <p>Desenvolvedor Web | Analista de Dados</p>
+    <br>
+    <a href="docs/curriculo.pdf" download class="download-btn">
+        <i class="fas fa-download"></i> Baixar Currículo
+    </a>
+</header>
+    
+    <!-- Navegação -->
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+    <center>
+    <!-- Seção Sobre -->
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <div class="sobre-content">
+            <img src="images/eu.jpg" alt="Sua Foto" class="sobre-img">
+            <div>
+                <h3>Desenvolvedor Full Stack formado em Análise e Desenvolvimento de Sistemas, com experiência em desenvolvimento web. Apaixonado por tecnologia, me dedico a criar soluções robustas que entregam valor real aos usuários. Comprometido com boas práticas de desenvolvimento, performance e código limpo, estou sempre buscando aprender e evoluir profissionalmente.</h3>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Seção Habilidades -->
+<!-- Seção Habilidades -->
+<section id="habilidades">
+    <h2>Habilidades</h2>
+    <div class="skills-container">
+        <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-react"></i></div>
+            <h3>React</h3>
+            
+        </div>
+        <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-js"></i></div>
+            <h3>JavaScript</h3>
+           
+        </div>
+        <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-laravel"></i></div>
+            <h3>Laravel</h3>
+           
+        </div>
+
+             <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-node-js"></i></div>
+            <h3>Node.js</h3>
+         
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-icon"><i class="fas fa-database"></i></div>
+            <h3>SQL</h3>
+           
+        </div>
+
+
+         <div class="skill-card">
+            <div class="skill-icon"><i class="fab fa-linux"></i></div>
+            <h3>Linux</h3>
+           
+        </div>
+
+    </div>
+</section>
+    
+    <!-- Seção Projetos -->
+    <section id="projetos">
+        <h2>Projetos</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="images/react movies.png" alt="Projeto 1" class="project-img">
+                <div class="project-info">
+                    <h3>React Movies</h3>
+                    <p>Um aplicativo web que consome dados de uma API para exibir informações completas sobre filmes,
+                         incluindo orçamento, avaliações, sinopse e detalhes técnicos, com busca personalizada.</p>
+                    <div class="project-links">
+                        <a href="https://math1614.github.io/React_Movies/"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        <a href="https://github.com/math1614/React_Movies"><i class="fab fa-github"></i> Código</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/imc.png"alt="Projeto 2" class="project-img">
+                <div class="project-info">
+                    <h3>Calculadora IMC</h3>
+                    <p>Um aplicativo web que calcula o Índice de Massa Corporal (IMC) a partir do peso e altura inseridos, classificando o resultado conforme padrões da OMS.</p>
+                    <div class="project-links">
+                        <a href="https://math1614.github.io/calculadora_IMC/"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        <a href="https://github.com/math1614/calculadora_IMC"><i class="fab fa-github"></i> Código</a>
+                    </div>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="images/codeburguer.png" alt="Projeto 3" class="project-img">
+                <div class="project-info">
+                    <h3>Code Burguer</h3>
+                    <p>App web com cardápio online que envia pedidos diretamente para o WhatsApp do restaurante.</p>
+                    <div class="project-links">
+                        <a href="https://math1614.github.io/CodeBurguer/"><i class="fas fa-external-link-alt"></i> Demo</a>
+                        <a href="https://github.com/math1614/CodeBurguer"><i class="fab fa-github"></i> Código</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+   <!-- Seção Contato -->
+<section id="contato">
+     <a href="docs/curriculo.pdf" download class="download-btn">
+            <i class="fas fa-file-pdf"></i> Baixar Currículo PDF
+        </a>
+    <h2>Contato</h2>
+            <h3>Mensagem</h3>
+            <form id="whatsappForm">
+                <div class="form-group">
+                    <input type="text" id="nome" placeholder="Seu Nome" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="mensagem" placeholder="Sua Mensagem" required></textarea>
+                </div>
+                <button type="submit">Enviar via WhatsApp</button>
+            </form>
+        </div>
+    </div>
+</section>
+    
+    <!-- Rodapé -->
+    <footer>
+        <div class="social-links">
+            <a href="https://github.com/math1614"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/matheus-augusto-bbb37321b/"><i class="fab fa-linkedin"></i></a>
+            <a href="https://wa.me/5561998358467" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+       
+    </footer>
+    
+    <script>
+        // Formulário para WhatsApp
+const whatsappForm = document.getElementById('whatsappForm');
+whatsappForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const nome = document.getElementById('nome').value;
+    const mensagem = document.getElementById('mensagem').value;
+    
+    const numeroWhatsApp = 'SEU_NUMERO'; 
+    const texto = `Olá Matheus! Meu nome é ${nome}. ${mensagem}`;
+    const url = `https://wa.me/${5561998358467}?text=${encodeURIComponent(texto)}`;
+    
+    window.open(url, '_blank');
+    whatsappForm.reset();
+});
+    </script>
+    </center>
+</body>
+</html>
